@@ -1,9 +1,125 @@
-# TabGecko downloads
+# TabGecko Releases
 
-Windows installer, browser kernel packages and update metadata for [TabGecko](https://tabgecko.com).
+Official installers, checksums, and signed update metadata for **[TabGecko](https://tabgecko.com)** — a dual-engine (Chromium and Firefox) anti-detect browser for Windows and macOS with 364 MCP tools, local REST API, RPA automation, and encrypted cloud sync.
 
-[Download the latest release](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest)
+[Download latest release (v0.7.12)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com) · [Documentation](https://tabgecko.com/documentation/) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
 
-Install `TabGecko-Setup-<version>.exe`. The application installs the separate Chromium and Firefox kernel packages itself and keeps them up to date. Each release also includes checksums and update metadata.
+---
 
-The Windows installer is not Authenticode-signed. Application and kernel updates are verified using signed metadata. See the release notes for the changes in each version.
+## English
+
+### Downloads
+
+| Platform | Asset | Notes |
+| --- | --- | --- |
+| Windows (x64) | `TabGecko-Setup-<version>.exe` | NSIS installer; installs and updates Chromium and Firefox kernels automatically |
+| macOS (Apple Silicon, arm64) | `TabGecko-<version>-mac-arm64.dmg` / `.zip` | Requires macOS 13 Ventura or newer; Intel builds are published here when available |
+| Verification | `SHA256SUMS.txt`, `latest.yml`, `latest-mac-arm64.yml`, `update-trust.json` | SHA-256 checksums and signed update metadata |
+
+### Package Managers
+
+**macOS (Homebrew)**
+
+```bash
+brew install --cask sucukdeluxe/tabgecko/tabgecko
+```
+
+Tap repository: [Sucukdeluxe/homebrew-tabgecko](https://github.com/Sucukdeluxe/homebrew-tabgecko)
+
+**Windows (Scoop)**
+
+```powershell
+scoop bucket add tabgecko https://github.com/Sucukdeluxe/scoop-tabgecko
+scoop install tabgecko
+```
+
+Bucket repository: [Sucukdeluxe/scoop-tabgecko](https://github.com/Sucukdeluxe/scoop-tabgecko)
+
+**Windows (WinGet)**
+
+```powershell
+winget install TabGecko.TabGecko
+```
+
+If the latest version is still pending review in `microsoft/winget-pkgs`, download `TabGecko-Setup-<version>.exe` directly from [Releases](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest).
+
+### Key Capabilities
+
+- **Dual-Engine Profiles**: Isolated Chromium and Firefox profiles with separate cookies, storage, extensions, proxies (HTTP, HTTPS, SOCKS5), and fingerprint configurations.
+- **364 MCP Tools**: Built-in Streamable HTTP MCP server plus stdio bridge (`tabgecko.mjs`) for Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, Antigravity, and VS Code — covering profile management, browser tab actions (`page_*`), Chrome DevTools (`devtools_*`), and RPA workflows. See [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp).
+- **Local REST API & SDKs**: 392 OpenAPI operations, TypeScript/Python/C# SDKs, Playwright/Puppeteer/Selenium attachment, and an AdsPower-compatible API mode. See [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
+- **RPA & Window Synchronizer**: Visual workflow recorder, schedule and step validation, and multi-window input synchronization.
+- **Encrypted Cloud Sync & Teams**: Local-first profile storage with encrypted team sharing, roles, and permissions.
+
+### Plans
+
+| Plan | Price | Limits |
+| --- | --- | --- |
+| **Free** | €0 / month (no payment method required) | 10 stored profiles, 500 launches/day, 3 team members, 60 API/MCP requests/min, unlimited concurrent windows and groups |
+| **Premium** | €9.99 / month (€24.99 / 3 mo · €89.99 / year) | 25,000 stored profiles, 5,000 launches/day, 20 team members, 1,800 API/MCP requests/min, Cloud Sync, RPA, Synchronizer, custom extensions |
+
+**1 Month of Premium Free**: Create a Free account at [tabgecko.com](https://tabgecko.com) and redeem gift code `TABGECKO10` under **Subscription** (valid through December 31, 2026 — no payment method, no automatic renewal).
+
+### Verification & Signing
+
+The Windows installer is currently not Authenticode-signed, and the macOS app is not Apple-notarized. Every release includes `SHA256SUMS.txt` for manual verification, and in-app application and browser kernel updates are verified using signed update metadata.
+
+---
+
+## Deutsch
+
+### Downloads
+
+| Plattform | Datei | Hinweis |
+| --- | --- | --- |
+| Windows (x64) | `TabGecko-Setup-<version>.exe` | NSIS-Installer; installiert und aktualisiert die Chromium- und Firefox-Kerne automatisch |
+| macOS (Apple Silicon, arm64) | `TabGecko-<version>-mac-arm64.dmg` / `.zip` | Ab macOS 13 Ventura; Intel-Builds werden bei Verfügbarkeit ebenfalls hier veröffentlicht |
+| Prüfung | `SHA256SUMS.txt`, `latest.yml`, `latest-mac-arm64.yml`, `update-trust.json` | SHA-256-Prüfsummen und signierte Update-Metadaten |
+
+### Paketmanager
+
+**macOS (Homebrew)**
+
+```bash
+brew install --cask sucukdeluxe/tabgecko/tabgecko
+```
+
+**Windows (Scoop)**
+
+```powershell
+scoop bucket add tabgecko https://github.com/Sucukdeluxe/scoop-tabgecko
+scoop install tabgecko
+```
+
+**Windows (WinGet)**
+
+```powershell
+winget install TabGecko.TabGecko
+```
+
+### Funktionsumfang
+
+- **Dual-Engine-Profile**: Getrennte Chromium- und Firefox-Profile mit eigenen Cookies, Browserdaten, Erweiterungen, Proxys (HTTP, HTTPS, SOCKS5) und Fingerprint-Einstellungen.
+- **364 MCP-Werkzeuge**: Integrierter Streamable-HTTP-MCP-Server sowie stdio-Bridge (`tabgecko.mjs`) für Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, Antigravity und VS Code. Details im Repository [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp).
+- **Lokale REST-API & SDKs**: 392 OpenAPI-Operationen, SDKs für TypeScript, Python und C#, Anbindung an Playwright, Puppeteer und Selenium sowie AdsPower-Kompatibilitätsmodus. Details im Repository [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
+- **RPA & Fenster-Synchronizer**: Visueller Workflow-Recorder, Validierung und synchrone Eingaben über mehrere Profilfenster.
+- **Verschlüsselter Cloud-Abgleich & Teams**: Lokale Profilspeicherung mit verschlüsseltem Team-Abgleich, Rollen und Rechten.
+
+### Tarife
+
+- **Free (0,00 €/Monat, ohne Zahlungsdaten)**: 10 gespeicherte Profile, 500 Starts pro Tag, 3 Teammitglieder, 60 API-/MCP-Anfragen pro Minute.
+- **Premium (9,99 €/Monat · 24,99 €/3 Monate · 89,99 €/Jahr)**: 25.000 gespeicherte Profile, 5.000 Starts pro Tag, 20 Teammitglieder, 1.800 API-/MCP-Anfragen pro Minute, Cloud-Abgleich, RPA, Synchronizer und eigene Erweiterungen.
+- **1 Monat Premium kostenlos**: Kostenloses Konto auf [tabgecko.com](https://tabgecko.com) anlegen und unter **Abonnement** den Gutscheincode `TABGECKO10` einlösen (gültig bis 31.12.2026, ohne Zahlungsdaten und ohne automatische Verlängerung).
+
+### Prüfung & Signatur
+
+Der Windows-Installer ist derzeit nicht Authenticode-signiert und die macOS-App nicht von Apple notarisiert. Jedes Release enthält `SHA256SUMS.txt`; Anwendungs- und Browserkern-Updates werden über signierte Metadaten geprüft.
+
+---
+
+## Related Repositories
+
+- [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp) — MCP stdio bridge, `SKILL.md`, client configs, and MCP Registry metadata
+- [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk) — TypeScript, Python, and C# SDKs, OpenAPI 3.x spec, and AdsPower migration guide
+- [Sucukdeluxe/homebrew-tabgecko](https://github.com/Sucukdeluxe/homebrew-tabgecko) — Homebrew Cask tap for macOS
+- [Sucukdeluxe/scoop-tabgecko](https://github.com/Sucukdeluxe/scoop-tabgecko) — Scoop bucket for Windows
