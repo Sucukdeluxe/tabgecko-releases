@@ -2,7 +2,7 @@
 
 Official installers, checksums, and signed update metadata for **[TabGecko](https://tabgecko.com)** — a dual-engine (Chromium and Firefox) anti-detect browser for Windows and macOS with 364 MCP tools, local REST API, RPA automation, and encrypted cloud sync.
 
-[Download latest release (v0.7.12)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com) · [Documentation](https://tabgecko.com/documentation/) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
+[Download latest release (v0.7.15)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com) · [Documentation](https://tabgecko.com/documentation/) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
 
 ---
 
