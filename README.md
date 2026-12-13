@@ -1,8 +1,8 @@
 # TabGecko Releases
 
-Official installers, checksums, and signed update metadata for **[TabGecko](https://tabgecko.com)**  -  a dual-engine (Chromium and Firefox) anti-detect browser for Windows and macOS with 391 MCP tools, local REST API, RPA automation, and encrypted cloud sync.
+Official installers, checksums, and signed update metadata for **[TabGecko](https://tabgecko.com)** - a dual-engine (Chromium and Firefox) anti-detect browser for Windows and macOS with 391 MCP tools, local REST API, RPA automation, and encrypted cloud sync.
 
-[Download latest release (v0.7.21)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com) · [Documentation](https://tabgecko.com/documentation/) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
+[Download latest release (v0.7.22)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com) · [Documentation](https://tabgecko.com/documentation/) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
 
 ---
 
@@ -46,8 +46,8 @@ If the latest version is still pending review in `microsoft/winget-pkgs`, downlo
 ### Key Capabilities
 
 - **Dual-Engine Profiles**: Isolated Chromium and Firefox profiles with separate cookies, storage, extensions, proxies (HTTP, HTTPS, SOCKS5), and fingerprint configurations.
-- **364 MCP Tools**: Built-in Streamable HTTP MCP server plus stdio bridge (`tabgecko.mjs`) for Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, Antigravity, and VS Code  -  covering profile management, browser tab actions (`page_*`), Chrome DevTools (`devtools_*`), and RPA workflows. See [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp).
-- **Local REST API & SDKs**: 391 OpenAPI operations, TypeScript/Python/C# SDKs, Playwright/Puppeteer/Selenium attachment, and an AdsPower-compatible API mode. See [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
+- **391 MCP Tools**: Built-in Streamable HTTP MCP server plus stdio bridge (`tabgecko.mjs`) for Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, Antigravity, and VS Code - covering profile management, browser tab actions (`page_*`), Chrome DevTools (`devtools_*`), and RPA workflows. See [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp).
+- **Local REST API & SDKs**: 402 OpenAPI operations, TypeScript/Python/C# SDKs, Playwright/Puppeteer/Selenium attachment, and an AdsPower-compatible API mode. See [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
 - **RPA & Window Synchronizer**: Visual workflow recorder, schedule and step validation, and multi-window input synchronization.
 - **Encrypted Cloud Sync & Teams**: Local-first profile storage with encrypted team sharing, roles, and permissions.
 
@@ -58,7 +58,7 @@ If the latest version is still pending review in `microsoft/winget-pkgs`, downlo
 | **Free** | €0 / month (no payment method required) | 10 stored profiles, 500 launches/day, 3 team members, 60 API/MCP requests/min, unlimited concurrent windows and groups |
 | **Premium** | €9.99 / month (€24.99 / 3 mo · €89.99 / year) | 25,000 stored profiles, 5,000 launches/day, 20 team members, 1,800 API/MCP requests/min, Cloud Sync, RPA, Synchronizer, custom extensions |
 
-**1 Month of Premium Free**: Create a Free account at [tabgecko.com](https://tabgecko.com) and redeem gift code `TABGECKO10` under **Subscription** (valid through December 31, 2026  -  no payment method, no automatic renewal).
+**1 Month of Premium Free**: Create a Free account at [tabgecko.com](https://tabgecko.com) and redeem gift code `TABGECKO10` under **Subscription** (valid through December 31, 2026 - no payment method, no automatic renewal).
 
 ### Verification & Signing
 
@@ -101,7 +101,7 @@ winget install TabGecko.TabGecko
 
 - **Dual-Engine-Profile**: Getrennte Chromium- und Firefox-Profile mit eigenen Cookies, Browserdaten, Erweiterungen, Proxys (HTTP, HTTPS, SOCKS5) und Fingerprint-Einstellungen.
 - **391 MCP-Werkzeuge**: Integrierter Streamable-HTTP-MCP-Server sowie stdio-Bridge (`tabgecko.mjs`) für Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, Antigravity und VS Code. Details im Repository [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp).
-- **Lokale REST-API & SDKs**: 391 OpenAPI-Operationen, SDKs für TypeScript, Python und C#, Anbindung an Playwright, Puppeteer und Selenium sowie AdsPower-Kompatibilitätsmodus. Details im Repository [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
+- **Lokale REST-API & SDKs**: 402 OpenAPI-Operationen, SDKs für TypeScript, Python und C#, Anbindung an Playwright, Puppeteer und Selenium sowie AdsPower-Kompatibilitätsmodus. Details im Repository [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
 - **RPA & Fenster-Synchronizer**: Visueller Workflow-Recorder, Validierung und synchrone Eingaben über mehrere Profilfenster.
 - **Verschlüsselter Cloud-Abgleich & Teams**: Lokale Profilspeicherung mit verschlüsseltem Team-Abgleich, Rollen und Rechten.
 
@@ -119,7 +119,7 @@ Der Windows-Installer ist derzeit nicht Authenticode-signiert und die macOS-App 
 
 ## Related Repositories
 
-- [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp)  -  MCP stdio bridge, `SKILL.md`, client configs, and MCP Registry metadata
-- [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk)  -  TypeScript, Python, and C# SDKs, OpenAPI 3.x spec, and AdsPower migration guide
-- [Sucukdeluxe/homebrew-tabgecko](https://github.com/Sucukdeluxe/homebrew-tabgecko)  -  Homebrew Cask tap for macOS
-- [Sucukdeluxe/scoop-tabgecko](https://github.com/Sucukdeluxe/scoop-tabgecko)  -  Scoop bucket for Windows
+- [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp) - MCP stdio bridge, `SKILL.md`, client configs, and MCP Registry metadata
+- [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk) - TypeScript, Python, and C# SDKs, OpenAPI 3.x spec, and AdsPower migration guide
+- [Sucukdeluxe/homebrew-tabgecko](https://github.com/Sucukdeluxe/homebrew-tabgecko) - Homebrew Cask tap for macOS
+- [Sucukdeluxe/scoop-tabgecko](https://github.com/Sucukdeluxe/scoop-tabgecko) - Scoop bucket for Windows
