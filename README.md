@@ -1,12 +1,16 @@
 # TabGecko Releases
 
-Official installers, checksums, and signed update metadata for **[TabGecko](https://tabgecko.com/go/github-releases)** - a dual-engine (Chromium and Firefox) anti-detect browser for Windows and macOS with modular MCP tools, local REST API (428 OpenAPI operations), RPA automation, and encrypted cloud sync.
+Official installers, checksums, and signed update metadata for **[TabGecko](https://tabgecko.com/go/github-releases)** - a dual-engine (Chromium and Firefox) anti-detect browser for Windows and macOS with modular MCP tools, local REST API (429 OpenAPI operations), RPA automation, and encrypted cloud sync.
 
-[Download latest release (v0.7.27)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com/go/github-releases) · [Documentation](https://tabgecko.com/go/github-releases?to=docs) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
+[Download latest release (v0.7.29)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com/go/github-releases) · [Documentation](https://tabgecko.com/go/github-releases?to=docs) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
 
 ---
 
 ## English
+
+On Windows x64 and macOS (Apple silicon), Chromium 160.0.8195.45-r1 is the latest stable build and the default for new Chromium profiles. Existing profiles and explicit version choices stay unchanged. Chromium 159.0.8154.113-r2 and Firefox 153.9.0-r22 (ESR) are also available.
+
+The full MCP catalog in TabGecko 0.7.29 contains 419 tools. The selected toolset and permissions determine which tools a client can use.
 
 ### Downloads
 
@@ -37,17 +41,13 @@ Bucket repository: [Sucukdeluxe/scoop-tabgecko](https://github.com/Sucukdeluxe/s
 
 **Windows (WinGet)**
 
-```powershell
-winget install TabGecko.TabGecko
-```
-
-If the latest version is still pending review in `microsoft/winget-pkgs`, download `TabGecko-Setup-<version>.exe` directly from [Releases](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest).
+The [first WinGet submission](https://github.com/microsoft/winget-pkgs/pull/502065) is awaiting review. Until it is accepted, use the [Windows installer](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest).
 
 ### Key Capabilities
 
 - **Dual-Engine Profiles**: Isolated Chromium and Firefox profiles with separate cookies, storage, extensions, proxies (HTTP, HTTPS, SOCKS5), and fingerprint configurations.
 - **Modular MCP Tools**: Built-in Streamable HTTP MCP server (`?toolset=core` with ~24 tools plus composable `?caps=...` and full catalog), OAuth 2.1 Remote MCP, and stdio bridge / CLI (`tabgecko.mjs`) for Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, Antigravity, and VS Code - covering profile management, browser tab actions (`page_*`), Chrome DevTools (`devtools_*`), webhooks, and RPA workflows. See [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp).
-- **Local REST API & SDKs**: 428 OpenAPI operations across 350 paths, zero-dependency TypeScript/Python/C# SDKs, Playwright/Puppeteer/Selenium attachment, and AdsPower, Dolphin Anty, and GoLogin compatibility API modes. See [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
+- **Local REST API & SDKs**: 429 OpenAPI operations across 351 paths, zero-dependency TypeScript/Python/C# SDKs, Playwright/Puppeteer/Selenium attachment, and AdsPower, Dolphin Anty, and GoLogin compatibility API modes. See [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
 - **RPA & Window Synchronizer**: Visual workflow recorder, schedule and step validation, and multi-window input synchronization.
 - **Encrypted Cloud Sync & Teams**: Local-first profile storage with encrypted team sharing, roles, and permissions.
 
@@ -67,6 +67,10 @@ The Windows installer is currently not Authenticode-signed, and the macOS app is
 ---
 
 ## Deutsch
+
+Unter Windows x64 und macOS (Apple Silicon) ist Chromium 160.0.8195.45-r1 die neueste stabile Version und der Standard für neue Chromium-Profile. Bestehende Profile und ausdrücklich gewählte Versionen bleiben unverändert. Chromium 159.0.8154.113-r2 und Firefox 153.9.0-r22 (ESR) sind ebenfalls verfügbar.
+
+Der vollständige MCP-Katalog in TabGecko 0.7.29 enthält 419 Werkzeuge. Die Auswahl und die Berechtigungen bestimmen, welche Werkzeuge ein Client nutzen kann.
 
 ### Downloads
 
@@ -93,15 +97,13 @@ scoop install tabgecko
 
 **Windows (WinGet)**
 
-```powershell
-winget install TabGecko.TabGecko
-```
+Die [Erstaufnahme in WinGet](https://github.com/microsoft/winget-pkgs/pull/502065) wird noch geprüft. Bis zur Aufnahme kannst du den [Windows-Installer](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) herunterladen.
 
 ### Funktionsumfang
 
 - **Dual-Engine-Profile**: Getrennte Chromium- und Firefox-Profile mit eigenen Cookies, Browserdaten, Erweiterungen, Proxys (HTTP, HTTPS, SOCKS5) und Fingerprint-Einstellungen.
 - **Modulare MCP-Werkzeuge**: Integrierter Streamable-HTTP-MCP-Server (`?toolset=core` mit ~24 Werkzeugen plus kombinierbare `?caps=...` und Gesamtkatalog), Remote-MCP per OAuth 2.1 sowie stdio-Bridge und CLI (`tabgecko.mjs`) für Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, Antigravity und VS Code. Details im Repository [Sucukdeluxe/tabgecko-mcp](https://github.com/Sucukdeluxe/tabgecko-mcp).
-- **Lokale REST-API & SDKs**: 428 OpenAPI-Operationen auf 350 Pfaden, SDKs für TypeScript, Python und C#, Anbindung an Playwright, Puppeteer und Selenium sowie Kompatibilitätsmodi für AdsPower, Dolphin Anty und GoLogin. Details im Repository [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
+- **Lokale REST-API & SDKs**: 429 OpenAPI-Operationen auf 351 Pfaden, SDKs für TypeScript, Python und C#, Anbindung an Playwright, Puppeteer und Selenium sowie Kompatibilitätsmodi für AdsPower, Dolphin Anty und GoLogin. Details im Repository [Sucukdeluxe/tabgecko-sdk](https://github.com/Sucukdeluxe/tabgecko-sdk).
 - **RPA & Fenster-Synchronizer**: Visueller Workflow-Recorder, Validierung und synchrone Eingaben über mehrere Profilfenster.
 - **Verschlüsselter Cloud-Abgleich & Teams**: Lokale Profilspeicherung mit verschlüsseltem Team-Abgleich, Rollen und Rechten.
 
