@@ -58,7 +58,7 @@ The [first WinGet submission](https://github.com/microsoft/winget-pkgs/pull/5020
 | **Free** | €0 / month (no payment method required) | 10 stored profiles, 500 launches/day, 3 team members, 60 API/MCP requests/min, unlimited concurrent windows and groups |
 | **Premium** | €9.99 / month (€24.99 / 3 mo · €89.99 / year) | 10,000 stored profiles, 50,000 launches/day, 25 team members, 1,800 API/MCP requests/min, Cloud Sync, RPA, Synchronizer, custom extensions |
 
-**1 Month of Premium Free**: Create a Free account at [tabgecko.com](https://tabgecko.com/go/github-releases) and redeem gift code `TABGECKO10` under **Subscription** (valid through December 31, 2026 - no payment method, no automatic renewal).
+**1 Month of Premium Free**: Create a Free account at [tabgecko.com](https://tabgecko.com/go/github-releases) and redeem gift code `TABGECKO10` under **Subscription** (valid through January 31, 2027 - no payment method, no automatic renewal).
 
 ### Verification & Signing
 
@@ -111,7 +111,7 @@ Die [Erstaufnahme in WinGet](https://github.com/microsoft/winget-pkgs/pull/50206
 
 - **Free (0,00 €/Monat, ohne Zahlungsdaten)**: 10 gespeicherte Profile, 500 Starts pro Tag, 3 Teammitglieder, 60 API-/MCP-Anfragen pro Minute.
 - **Premium (9,99 €/Monat · 24,99 €/3 Monate · 89,99 €/Jahr)**: 10.000 gespeicherte Profile, 50.000 Starts pro Tag, 25 Teammitglieder, 1.800 API-/MCP-Anfragen pro Minute, Cloud-Abgleich, RPA, Synchronizer und eigene Erweiterungen.
-- **1 Monat Premium kostenlos**: Kostenloses Konto auf [tabgecko.com](https://tabgecko.com/go/github-releases) anlegen und unter **Abonnement** den Gutscheincode `TABGECKO10` einlösen (gültig bis 31.12.2026, ohne Zahlungsdaten und ohne automatische Verlängerung).
+- **1 Monat Premium kostenlos**: Kostenloses Konto auf [tabgecko.com](https://tabgecko.com/go/github-releases) anlegen und unter **Abonnement** den Gutscheincode `TABGECKO10` einlösen (gültig bis 31.01.2027, ohne Zahlungsdaten und ohne automatische Verlängerung).
 
 ### Prüfung & Signatur
 
