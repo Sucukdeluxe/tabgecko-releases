@@ -2,7 +2,7 @@
 
 Official installers, checksums, and signed update metadata for **[TabGecko](https://tabgecko.com/go/github-releases)** - a dual-engine (Chromium and Firefox) anti-detect browser for Windows and macOS with modular MCP tools, local REST API (504 OpenAPI operations), RPA automation, and encrypted cloud sync.
 
-[Download latest release (v0.7.36)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com/go/github-releases) · [Documentation](https://tabgecko.com/go/github-releases?to=docs) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
+[Download latest release (v0.7.37)](https://github.com/Sucukdeluxe/tabgecko-releases/releases/latest) · [Website](https://tabgecko.com/go/github-releases) · [Documentation](https://tabgecko.com/go/github-releases?to=docs) · [MCP Server & Bridge](https://github.com/Sucukdeluxe/tabgecko-mcp) · [SDKs & OpenAPI](https://github.com/Sucukdeluxe/tabgecko-sdk)
 
 ---
 
@@ -10,7 +10,7 @@ Official installers, checksums, and signed update metadata for **[TabGecko](http
 
 On Windows x64 and macOS (Apple Silicon), **Chromium 160.0.8195.45-r1 (Stable)** is the default for new Chromium profiles alongside **Chromium 161.0.8219.4-r1 (Beta)**, selectable older builds (159, 158, 156, 146), and **Firefox 153.9.0-r22 (ESR)**. Existing profiles and explicit version choices stay unchanged.
 
-The full MCP catalog in TabGecko 0.7.36 contains 452 tools. The selected toolset and permissions determine which tools a client can use.
+The full MCP catalog in TabGecko 0.7.37 contains 452 tools. The selected toolset and permissions determine which tools a client can use.
 
 ### Downloads
 
@@ -70,7 +70,7 @@ The Windows installer is currently not Authenticode-signed, and the macOS app is
 
 Unter Windows x64 und macOS (Apple Silicon) ist **Chromium 160.0.8195.45-r1 (Stable)** der Standard für neue Chromium-Profile, ergänzt durch **Chromium 161.0.8219.4-r1 (Beta)**, ältere wählbare Versionen (159, 158, 156, 146) und **Firefox 153.9.0-r22 (ESR)**. Bestehende Profile und ausdrücklich gewählte Versionen bleiben unverändert.
 
-Der vollständige MCP-Katalog in TabGecko 0.7.36 enthält 452 Werkzeuge. Die Auswahl und die Berechtigungen bestimmen, welche Werkzeuge ein Client nutzen kann.
+Der vollständige MCP-Katalog in TabGecko 0.7.37 enthält 452 Werkzeuge. Die Auswahl und die Berechtigungen bestimmen, welche Werkzeuge ein Client nutzen kann.
 
 ### Downloads
 
